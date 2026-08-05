@@ -1,0 +1,4 @@
+interface:
+  display_name: "语义概念海报"
+  short_description: "把字词语义转译为极简、强隐喻、强排版的高级概念艺术海报"
+  default_prompt: "使用 $semantic-concept-poster 为“自由”创作一张 16:9 横版概念海报。"
