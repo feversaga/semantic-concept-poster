@@ -18,14 +18,25 @@
 - "用字母 `EXIT` 设计一张极简艺术海报。"
 - "主题是『温柔的暴力』，生成展览感海报。"
 
-## 安装
+## 安装（跨平台兼容）
 
-将本仓库内容放入 skills 目录（如 `~/.workbuddy/skills/semantic-concept-poster/`）：
+本 skill 使用标准的 `SKILL.md`（YAML frontmatter: `name` + `description`）格式，**WorkBuddy 与 Codex CLI 可直接共用同一份文件**，无需任何格式转换。
+
+### WorkBuddy
 
 ```bash
 git clone https://github.com/feversaga/semantic-concept-poster.git \
   ~/.workbuddy/skills/semantic-concept-poster
 ```
+
+### Codex CLI
+
+```bash
+git clone https://github.com/feversaga/semantic-concept-poster.git \
+  ~/.codex/skills/semantic-concept-poster
+```
+
+> 说明：`agents/openai.yaml` 是 Codex 生态的 Agent 展示配置（display_name / short_description / default_prompt），WorkBuddy 会忽略该文件，仅读取 `SKILL.md`；Codex 同时读取两者。两份平台的 SKILL.md 完全一致，改一处即双端生效。
 
 ## 目录结构
 
